@@ -1,0 +1,20 @@
+{
+  "slug": "log-056",
+  "no": "LOG 056",
+  "date": "2026-11-29",
+  "topic": "Handling a good week: after a PR, a great run or a week where everything clicks we either float, ease off and skip, or get carried away and overdo it; a good result is received calmly and let go, and the next session is done the same as before",
+  "figure": "Marcus Aurelius, Roman emperor and Stoic, 121-180 AD (Meditations 8.33: receive good fortune without arrogance, and be ready to let it go). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "MARCUS AURELIUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "MARCUS AURELIUS · MEDITATIONS 8.33",
+      "en": ["HOLD IT", "LIGHTLY."],
+      "blocks": [
+        { "lines": ["ซ้อมดีได้ PR ใหม่ เราลอยไปหลายวัน", "แล้วก็เริ่มซ้อมหย่อนลง"] },
+        { "lines": ["มาร์คัส ออเรลิอัส จักรพรรดิโรมัน", "เตือนตัวเองว่า ได้มาอย่าหลงตัว", "และพร้อมปล่อยมันไปเมื่อถึงเวลา"], "tone": "muted" }
+      ]
+    }
+  ]
+}
