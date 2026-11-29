@@ -1,0 +1,20 @@
+{
+  "slug": "log-057",
+  "no": "LOG 057",
+  "date": "2026-11-30",
+  "topic": "Training the weak spot instead of the strong one: we keep repeating the sessions we are already good at or that look impressive, and skip what we are weak at (mobility, easy runs, legs, vegetables, early nights); Stoic practice aims at the habit that beats us most often, not at showing off",
+  "figure": "Epictetus, Stoic teacher c. 50-135 AD, a former slave (Discourses 3.12, On Training: training should not be showy or unnatural like walking a tightrope; it should work against our own tendencies, so whoever leans towards pleasure trains in the opposite direction). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "EPICTETUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "EPICTETUS · DISCOURSES 3.12",
+      "en": ["TRAIN", "WHAT YOU", "AVOID."],
+      "blocks": [
+        { "lines": ["เราชอบซ้อมสิ่งที่ถนัดอยู่แล้ว", "ส่วนที่อ่อน ก็ข้ามไปทุกครั้ง"] },
+        { "lines": ["เอพิคเททัส ครูสอนปรัชญา Stoic", "บอกว่าการฝึกไม่ได้มีไว้อวดใคร", "ให้ฝึกตรงที่เราแพ้ตัวเองบ่อยที่สุด"], "tone": "muted" }
+      ]
+    }
+  ]
+}
