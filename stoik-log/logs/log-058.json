@@ -1,0 +1,20 @@
+{
+  "slug": "log-058",
+  "no": "LOG 058",
+  "date": "2026-12-01",
+  "topic": "Coming back weaker after a break: after time off (work, illness, life) we lift less or run slower than before and keep measuring ourselves against our old numbers, which makes us ashamed or tempted to quit; what we had was borrowed, not owned, so we stop mourning the old self and build again from today's level",
+  "figure": "Seneca, Roman Stoic philosopher c. 4 BC-65 AD (Consolation to Marcia 10.1-2: all the external goods around us are on loan, not given to keep, and may be asked back without notice). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "SENECA",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "SENECA · TO MARCIA 10",
+      "en": ["IT WAS", "ON LOAN.", "TRAIN", "TODAY."],
+      "blocks": [
+        { "lines": ["พักไปนาน กลับมายกได้น้อยกว่าเดิม", "แล้วก็มัวแต่เทียบกับตัวเองคนเก่า"] },
+        { "lines": ["เซเนกา นักปรัชญา Stoic ชาวโรมัน", "บอกว่าสิ่งที่เรามีล้วนเป็นของยืม", "เลิกเสียดายตัวเลขเก่า เริ่มจากวันนี้"], "tone": "muted" }
+      ]
+    }
+  ]
+}
