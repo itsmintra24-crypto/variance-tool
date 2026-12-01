@@ -1,0 +1,20 @@
+{
+  "slug": "log-059",
+  "no": "LOG 059",
+  "date": "2026-12-02",
+  "topic": "Holding on to a passing remark: someone says 'still not slimmer?' or 'you run so slowly' and we carry that one sentence for days; in training a knock from a partner is shrugged off without a grudge, and we can treat everyday remarks the same way: keep a sensible distance if needed, hold no grudge, keep training",
+  "figure": "Marcus Aurelius, Roman emperor and Stoic, 121-180 AD (Meditations 6.20: in the gymnasium, when a sparring partner scratches us or butts us with his head, we don't take offence or suspect him afterwards; we keep an eye on him, but not as an enemy, and we should act like this in the rest of life). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "MARCUS AURELIUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "MARCUS AURELIUS · MEDITATIONS 6.20",
+      "en": ["NO", "GRUDGE.", "KEEP", "TRAINING."],
+      "blocks": [
+        { "lines": ["มีคนทักว่า ยังไม่ผอมอีกเหรอ", "ประโยคเดียว เราเก็บมาคิดหลายวัน"] },
+        { "lines": ["มาร์คัส ออเรลิอัส จักรพรรดิโรมัน", "บอกว่าในโรงฝึก โดนคู่ซ้อมชนหัว", "เราไม่ผูกใจเจ็บ แค่ระวังตัว แล้วซ้อมต่อ"], "tone": "muted" }
+      ]
+    }
+  ]
+}
