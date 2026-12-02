@@ -1,0 +1,20 @@
+{
+  "slug": "log-060",
+  "no": "LOG 060",
+  "date": "2026-12-03",
+  "topic": "Practising discipline quietly: we cut sugar for a week or wake at five to run and immediately need everyone to know, so the discipline starts to depend on being seen; Stoic practice is done for ourselves, not for an audience, so we train it and keep it to ourselves",
+  "figure": "Epictetus, Stoic teacher c. 50-135 AD, a former slave (Enchiridion 47: once you are used to simple living, don't make a show of it; if you drink only water, don't keep saying so; if you want to train yourself to endure hardship, do it for yourself and not for outsiders; when very thirsty, take a mouthful of cold water, spit it out, and tell no one). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "EPICTETUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "EPICTETUS · ENCHIRIDION 47",
+      "en": ["TRAIN IT.", "TELL", "NO ONE."],
+      "blocks": [
+        { "lines": ["ตื่นตีห้าไปวิ่ง งดหวานได้หนึ่งอาทิตย์", "แล้วก็อดไม่ได้ ต้องบอกให้ทุกคนรู้"] },
+        { "lines": ["เอพิคเททัส ครูสอนปรัชญา Stoic", "บอกว่าจะฝึกความอดทน ให้ฝึกเพื่อตัวเอง", "ทำให้เงียบ แล้วไม่ต้องบอกใคร"], "tone": "muted" }
+      ]
+    }
+  ]
+}
