@@ -1,0 +1,20 @@
+{
+  "slug": "log-061",
+  "no": "LOG 061",
+  "date": "2026-12-04",
+  "topic": "Competing hard and clean: we want to beat the friend we run with, out-lift the person next to us or win at work, and wanting to win is fine; the line is never winning by pulling someone else down (cutting the course, mocking their pace, talking them down), so we push our own effort to the limit and leave others standing",
+  "figure": "Chrysippus of Soli, third head of the Stoic school, c. 282-206 BC, who trained as a long-distance runner before philosophy (Diogenes Laertius 7.179); his runner analogy is preserved by Cicero, De Officiis 3.42: a runner in the stadium should strain with all his strength to win, but must never trip or push away his rival. Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "CHRYSIPPUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "CHRYSIPPUS · VIA CICERO",
+      "en": ["RUN TO", "WIN.", "TRIP", "NO ONE."],
+      "blocks": [
+        { "lines": ["วิ่งกับเพื่อนแล้วอยากชนะ", "ไม่ผิดเลย เร่งให้สุดได้"] },
+        { "lines": ["ไครซิปปัส นักปรัชญา Stoic", "ที่เคยเป็นนักวิ่งระยะไกล บอกว่า", "วิ่งสุดแรงเพื่อชนะได้ แต่ห้ามขัดขาใคร"], "tone": "muted" }
+      ]
+    }
+  ]
+}
