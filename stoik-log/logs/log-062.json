@@ -1,0 +1,20 @@
+{
+  "slug": "log-062",
+  "no": "LOG 062",
+  "date": "2026-12-05",
+  "topic": "Year-end party season: with gatherings every week we either skip every one to protect the routine or give up the whole month and promise to restart in January; we go, enjoy it with the people we love, and keep our own measure so the routine is still there the next morning",
+  "figure": "Seneca, Roman Stoic philosopher c. 4 BC-65 AD (Moral Letters 18.1-4: it is December and the city is given over to the festival; it takes a steady mind to stay sober while the crowd is drunk, but more self-control not to withdraw, to do what the crowd does but in a different way, neither standing out nor losing oneself in the crowd; one can keep the holiday without extravagance). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "SENECA",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "SENECA · LETTER 18",
+      "en": ["JOIN IN.", "STAY", "YOURSELF."],
+      "blocks": [
+        { "lines": ["ธันวาคม มีงานเลี้ยงแทบทุกสัปดาห์", "เราไม่หนีทุกงาน ก็ปล่อยทั้งเดือน"] },
+        { "lines": ["เซเนกา นักปรัชญา Stoic ชาวโรมัน", "เขียนถึงช่วงเทศกาลเดือนธันวาคมว่า", "ไปร่วมฉลองได้ แต่ไม่ต้องเกินพอดี"], "tone": "muted" }
+      ]
+    }
+  ]
+}
