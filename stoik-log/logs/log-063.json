@@ -1,0 +1,20 @@
+{
+  "slug": "log-063",
+  "no": "LOG 063",
+  "date": "2026-12-06",
+  "topic": "Late-night cravings: at night we open the fridge not from hunger but for something sweet, and decide in the moment; we give the urge a short delay and picture both moments, the few minutes of eating and how we feel afterwards, then choose with a clear head",
+  "figure": "Epictetus, Stoic teacher c. 50-135 AD, a former slave (Enchiridion 34: when you receive the impression of some pleasure, don't be carried away by it; let the thing wait and give yourself a delay; then call to mind both times, when you enjoy it and when afterwards you regret and reproach yourself, and set against them how pleased you will be if you refrain). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "EPICTETUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "EPICTETUS · ENCHIRIDION 34",
+      "en": ["PICTURE", "THE AFTER.", "THEN", "CHOOSE."],
+      "blocks": [
+        { "lines": ["ดึกแล้ว เปิดตู้เย็นทั้งที่ไม่ได้หิว", "แค่อยากได้อะไรหวาน ๆ สักหน่อย"] },
+        { "lines": ["เอพิคเททัส ครูสอนปรัชญา Stoic", "บอกให้รอก่อนสักพัก แล้วนึกถึงสองช่วง", "ตอนที่กิน กับความรู้สึกหลังกินเสร็จ"], "tone": "muted" }
+      ]
+    }
+  ]
+}
