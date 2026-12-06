@@ -1,0 +1,20 @@
+{
+  "slug": "log-064",
+  "no": "LOG 064",
+  "date": "2026-12-07",
+  "topic": "Waiting for the perfect healthy meal: the meal prep ran out or the 'clean' option isn't there, so we decide eating well is off for the day and order anything; plain, simple food that is available is good enough, and real hunger makes it taste fine",
+  "figure": "Seneca, Roman Stoic philosopher c. 4 BC-65 AD (Moral Letters 123.1-2: arriving late and tired at his Alban villa with nothing ready, the baker out of bread, he says coarse bread will become good if he waits, since hunger makes it fine; he will not eat until hunger bids). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "SENECA",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "SENECA · LETTER 123",
+      "en": ["NOT IDEAL.", "STILL", "ENOUGH."],
+      "blocks": [
+        { "lines": ["ข้าวกล่องที่เตรียมไว้หมด", "เลยคิดว่าวันนี้กินดีไม่ได้แล้ว"] },
+        { "lines": ["เซเนกา นักปรัชญา Stoic ชาวโรมัน", "เคยกลับถึงบ้านดึก มีแค่ขนมปังหยาบ ๆ", "เขาว่าหิวจริงเมื่อไร มันก็ดีพอแล้ว"], "tone": "muted" }
+      ]
+    }
+  ]
+}
