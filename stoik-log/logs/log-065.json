@@ -1,0 +1,20 @@
+{
+  "slug": "log-065",
+  "no": "LOG 065",
+  "date": "2026-12-08",
+  "topic": "The blame reflex: when progress stalls we blame work, the programme, the coach, the weather or ourselves; blame changes nothing, so we fix what we can and let the rest go",
+  "figure": "Marcus Aurelius, Roman emperor and Stoic, 121-180 AD (Meditations 8.17: if it is in your power, why do it? if in another's, whom do you blame? blame no one; correct the person if you can, if not, correct the thing itself; if not even that, what use is blaming?). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "MARCUS AURELIUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "MARCUS AURELIUS · MEDITATIONS 8.17",
+      "en": ["BLAME", "NO ONE.", "FIX WHAT", "YOU CAN."],
+      "blocks": [
+        { "lines": ["สัปดาห์นี้ไม่มีอะไรคืบหน้า", "เราโทษงาน โทษโปรแกรม โทษตัวเอง"] },
+        { "lines": ["มาร์คัส ออเรลิอัส จักรพรรดิโรมัน", "เคยเตือนตัวเองว่า อย่าโทษใคร", "แก้ได้ก็แก้ แก้ไม่ได้ โทษไปก็ไม่ช่วย"], "tone": "muted" }
+      ]
+    }
+  ]
+}
