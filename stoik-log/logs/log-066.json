@@ -1,0 +1,20 @@
+{
+  "slug": "log-066",
+  "no": "LOG 066",
+  "date": "2026-12-09",
+  "topic": "Nerves before a race, a test or a big session: we can't sleep, afraid of a bad time or of looking slow; the anxiety comes from wanting what isn't in our hands (the clock, other people's eyes), so we put our attention on doing our part well and let the result be",
+  "figure": "Epictetus, Stoic teacher c. 50-135 AD, a former slave (Discourses 2.13, On Anxiety: when I see someone anxious I ask what he wants, since if he wanted nothing outside his power he would not be anxious; the lyre player singing alone is calm, but on the stage he is anxious, even with a fine voice, because he wants not only to sing well but to be applauded, which is not in his power). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "EPICTETUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "EPICTETUS · DISCOURSES 2.13",
+      "en": ["PLAY", "THE SONG.", "NOT THE", "APPLAUSE."],
+      "blocks": [
+        { "lines": ["ก่อนวันแข่ง ใจเต้นจนนอนไม่หลับ", "กลัวเวลาไม่ดี กลัวคนมองว่าช้า"] },
+        { "lines": ["เอพิคเททัส ครูสอนปรัชญา Stoic", "บอกว่านักดนตรีประหม่าบนเวที", "เพราะอยากได้เสียงปรบมือ ที่คุมไม่ได้"], "tone": "muted" }
+      ]
+    }
+  ]
+}
