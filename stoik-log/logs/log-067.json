@@ -1,0 +1,20 @@
+{
+  "slug": "log-067",
+  "no": "LOG 067",
+  "date": "2026-12-10",
+  "topic": "Being ashamed of the right things: we feel embarrassed by a slow pace, a sweaty face, old shoes or light weights, yet feel nothing when we break a promise to ourselves; save shame for what is actually shameful (skipping what we said we'd do) and let the rest go",
+  "figure": "Cato the Younger, Roman statesman who lived by Stoic philosophy, 95-46 BC (Plutarch, Life of Cato the Younger 6.3: when a bright red purple was in fashion he wore the dark shade, and often went out without shoes or tunic, not to be noticed but to train himself to be ashamed only of what was truly shameful and to disregard people's low opinion of anything else). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "CATO",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "CATO · PLUTARCH, LIFE OF CATO 6",
+      "en": ["ASHAMED", "OF THE", "RIGHT", "THINGS."],
+      "blocks": [
+        { "lines": ["เราอายที่วิ่งช้า เหงื่อโชก", "แต่ไม่อายที่ผิดนัดกับตัวเอง"] },
+        { "lines": ["คาโต นักการเมืองโรมันสาย Stoic", "จงใจแต่งตัวไม่ตามแฟชั่น", "ฝึกให้อายแค่สิ่งที่น่าอายจริง ๆ"], "tone": "muted" }
+      ]
+    }
+  ]
+}
