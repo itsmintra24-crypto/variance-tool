@@ -1,0 +1,20 @@
+{
+  "slug": "log-068",
+  "no": "LOG 068",
+  "date": "2026-12-11",
+  "topic": "Keeping score with yourself: after a good week of training and eating well we feel the body owes us, so we 'reward' ourselves with a binge or expect the scale to pay us back; the session was the point, so we don't keep accounts, we just do it again",
+  "figure": "Marcus Aurelius, Roman emperor and Stoic, 121-180 AD (Meditations 5.6: some, when they do a good turn, count it as owed to them; but be like the horse that has run its race, the dog that has tracked, the bee that has made honey, or the vine that bears grapes and asks nothing more, then goes on to bear again in season). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "MARCUS AURELIUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "MARCUS AURELIUS · MEDITATIONS 5.6",
+      "en": ["KEEP", "NO SCORE.", "GO AGAIN."],
+      "blocks": [
+        { "lines": ["ซ้อมครบ กินดีมาทั้งอาทิตย์", "เลยรู้สึกว่าร่างกายติดหนี้เรา"] },
+        { "lines": ["มาร์คัส ออเรลิอัส จักรพรรดิสาย Stoic", "บอกว่าม้าวิ่งเสร็จ ไม่ทวงอะไรจากใคร", "เถาองุ่นออกผลแล้ว ก็แค่ออกผลอีกรอบ"], "tone": "muted" }
+      ]
+    }
+  ]
+}
