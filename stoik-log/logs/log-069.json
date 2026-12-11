@@ -1,0 +1,36 @@
+{
+  "slug": "log-069",
+  "no": "LOG 069",
+  "date": "2026-12-12",
+  "topic": "Identity before goals: we set targets in numbers (kilos to lose, kilometres to run) but never decide who we want to be; when we first decide the kind of person we are training to become, each small choice (train, eat, sleep) becomes simply what that person does",
+  "figure": "Epictetus, Stoic teacher c. 50-135 AD, a former slave (Discourses 3.23.1-2: first say to yourself who you want to be, then do what you have to do; in almost everything else we see this, those who take up athletics first decide what they want to be and then do what follows). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "EPICTETUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "EPICTETUS · DISCOURSES 3.23",
+      "en": [
+        "DECIDE",
+        "WHO.",
+        "THEN TRAIN."
+      ],
+      "blocks": [
+        {
+          "lines": [
+            "เราตั้งเป้าเป็นตัวเลขเสมอ",
+            "แต่ไม่เคยถามว่าอยากเป็นคนแบบไหน"
+          ]
+        },
+        {
+          "lines": [
+            "เอพิคเททัส ครูสอนปรัชญา Stoic",
+            "บอกว่านักกีฬาเลือกก่อนว่าจะเป็นใคร",
+            "แล้วค่อยทำสิ่งที่ตามมา"
+          ],
+          "tone": "muted"
+        }
+      ]
+    }
+  ]
+}
