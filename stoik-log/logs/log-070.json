@@ -1,0 +1,20 @@
+{
+  "slug": "log-070",
+  "no": "LOG 070",
+  "date": "2026-12-13",
+  "topic": "When the old way of training no longer fits (age, a new job, a changed body or schedule): we treat it as all or nothing and quit because we can't do it the way we used to; we change the form, scale it to what the body and life allow now, and keep the habit",
+  "figure": "Seneca, Roman Stoic philosopher c. 4 BC-65 AD (Moral Letters 83.3-5: in old age his exercise is brief; he still runs with the slave boy Pharius and barely keeps pace; he once plunged into cold water every New Year's Day in the canal, then moved to the Tiber, and now to a tub warmed by the sun, bathing only when he feels strong). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "SENECA",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "SENECA · LETTER 83",
+      "en": ["CHANGE", "THE FORM.", "KEEP THE", "HABIT."],
+      "blocks": [
+        { "lines": ["ร่างกายเปลี่ยน ชีวิตเปลี่ยน", "ทำแบบเดิมไม่ไหว เลยเลิกทั้งหมด"] },
+        { "lines": ["เซเนกา นักปรัชญา Stoic ชาวโรมัน", "เคยลงน้ำเย็นจัดทุกวันขึ้นปีใหม่", "พอแก่ตัว ก็ย้ายมาแช่อ่างที่บ้าน แต่ไม่เลิก"], "tone": "muted" }
+      ]
+    }
+  ]
+}
