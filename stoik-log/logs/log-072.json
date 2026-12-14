@@ -1,0 +1,20 @@
+{
+  "slug": "log-072",
+  "no": "LOG 072",
+  "date": "2026-12-15",
+  "topic": "Overcomplicating training: we keep adding apps, trackers, supplements and new programmes until the routine is so heavy we burn out and quit; we strip it back and ask of each thing whether it is actually necessary",
+  "figure": "Marcus Aurelius, Roman emperor and Stoic, 121-180 AD (Meditations 4.24: 'do few things if you want tranquillity' (Democritus), better still, do only what is necessary; most of what we say and do is unnecessary, so ask on each occasion whether this is one of the unnecessary things). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "MARCUS AURELIUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "MARCUS AURELIUS · MEDITATIONS 4.24",
+      "en": ["DO LESS.", "DO WHAT", "MATTERS."],
+      "blocks": [
+        { "lines": ["แอปนับแคล อาหารเสริม โปรแกรมใหม่", "เพิ่มเข้ามาเรื่อย ๆ จนเหนื่อยจะเลิก"] },
+        { "lines": ["มาร์คัส ออเรลิอัส จักรพรรดิโรมัน", "เตือนตัวเองให้ถามทุกครั้งว่า", "สิ่งนี้จำเป็นจริงไหม"], "tone": "muted" }
+      ]
+    }
+  ]
+}
