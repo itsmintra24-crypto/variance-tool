@@ -1,0 +1,20 @@
+{
+  "slug": "log-073",
+  "no": "LOG 073",
+  "date": "2026-12-16",
+  "topic": "Seeing more of your own flaws as you improve: the longer we train, the more we notice bad form, sloppy eating, weak spots, and we feel worse than when we started; noticing faults we used to miss is itself the sign that we are getting better, so we treat it as information to work on, not proof we are failing",
+  "figure": "Seneca, Roman Stoic philosopher c. 4 BC-65 AD (Moral Letters 6.1: he feels he is being not only improved but transformed; the very fact that his mind now sees faults it was unaware of before is proof of a change for the better). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "SENECA",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "SENECA · LETTER 6",
+      "en": ["SEEING", "THE FLAW IS", "PROGRESS."],
+      "blocks": [
+        { "lines": ["ยิ่งซ้อม ยิ่งเห็นข้อผิดของตัวเอง", "จนรู้สึกว่าแย่กว่าตอนเริ่มอีก"] },
+        { "lines": ["เซเนกา นักปรัชญา Stoic ชาวโรมัน", "บอกว่าการเห็นข้อเสียที่เคยมองข้าม", "คือหลักฐานว่าเรากำลังดีขึ้น"], "tone": "muted" }
+      ]
+    }
+  ]
+}
