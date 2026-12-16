@@ -1,0 +1,20 @@
+{
+  "slug": "log-074",
+  "no": "LOG 074",
+  "date": "2026-12-17",
+  "topic": "Discipline as freedom, not a cage: we feel routine takes our freedom away (can't eat whatever, can't sleep late), but when every craving gets its way it is the craving that decides; being free means being able to say no",
+  "figure": "Epictetus, Stoic teacher c. 50-135 AD, born a slave (Discourses 4.1, On Freedom: freedom is not gained by satisfying our desires but by removing/mastering them). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "EPICTETUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "EPICTETUS · DISCOURSES 4.1",
+      "en": ["FREE MEANS", "YOU CAN", "SAY NO."],
+      "blocks": [
+        { "lines": ["เรานึกว่าวินัยทำให้เสียอิสระ", "จะกินจะนอนตามใจก็ไม่ได้"] },
+        { "lines": ["เอพิคเททัส ครู Stoic ที่เกิดเป็นทาส", "สอนว่าอิสระไม่ได้มาจากการตามใจ", "แต่มาจากการที่ความอยากสั่งเราไม่ได้"], "tone": "muted" }
+      ]
+    }
+  ]
+}
