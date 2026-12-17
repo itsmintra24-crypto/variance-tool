@@ -1,0 +1,36 @@
+{
+  "slug": "log-075",
+  "no": "LOG 075",
+  "date": "2026-12-18",
+  "topic": "Being honest with ourselves about our own training: we round the run up, leave the late-night snack out of the food log, call a half-done session 'done'; the record only helps if it is true, and the person we fool is ourselves",
+  "figure": "Marcus Aurelius, Roman emperor and Stoic, 121-180 AD (Meditations 12.17: if it is not right, do not do it; if it is not true, do not say it). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "MARCUS AURELIUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "MARCUS AURELIUS · MEDITATIONS 12.17",
+      "en": [
+        "NOT TRUE?",
+        "DON'T",
+        "LOG IT."
+      ],
+      "blocks": [
+        {
+          "lines": [
+            "วิ่งไม่ครบ แต่จดว่าครบ",
+            "ขนมตอนดึก ก็ไม่ได้จดลงไป"
+          ]
+        },
+        {
+          "lines": [
+            "มาร์คัส ออเรลิอัส จักรพรรดิสาย Stoic",
+            "เตือนตัวเองว่า ถ้าไม่จริง ก็อย่าพูด",
+            "คนแรกที่เราไม่ควรหลอก คือตัวเอง"
+          ],
+          "tone": "muted"
+        }
+      ]
+    }
+  ]
+}
