@@ -1,0 +1,32 @@
+{
+  "slug": "log-076",
+  "no": "LOG 076",
+  "date": "2026-12-19",
+  "topic": "'I've always been like this': we treat old habits (eating late, sleeping late, barely moving) as who we are and decide change isn't for us; habits were learned, so they can be unlearned, slowly, and unlearning is part of improving",
+  "figure": "Seneca, Roman Stoic philosopher c. 4 BC-65 AD (Moral Letters 50: we blame circumstances for faults that are in us; the mind can be reshaped at any age, as bent timber is straightened; learning virtue means unlearning vice). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "SENECA",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "SENECA · MORAL LETTERS 50",
+      "en": ["LEARNED.", "CAN BE", "UNLEARNED."],
+      "blocks": [
+        {
+          "lines": [
+            "“ก็เป็นคนแบบนี้มาตลอด”",
+            "กินดึก นอนดึก ไม่ค่อยขยับ"
+          ]
+        },
+        {
+          "lines": [
+            "เซเนกา นักปรัชญาสาย Stoic ชาวโรมัน",
+            "บอกว่าไม้ที่งอ ยังดัดให้ตรงได้",
+            "นิสัยที่เราฝึกมา ก็ฝึกกลับได้"
+          ],
+          "tone": "muted"
+        }
+      ]
+    }
+  ]
+}
