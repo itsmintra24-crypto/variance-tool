@@ -1,0 +1,32 @@
+{
+  "slug": "log-077",
+  "no": "LOG 077",
+  "date": "2026-12-20",
+  "topic": "Keeping the rules we set for ourselves: we keep promises to other people but bend our own ('in bed by eleven', 'no eating late') every night; treat the rules we chose as laws, whatever others say",
+  "figure": "Epictetus, Stoic teacher c. 50-135 AD, a former slave (Enchiridion 50: whatever rules are set before you, abide by them as laws, as if it would be impious to break them, and pay no attention to what anyone says about you). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "EPICTETUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "EPICTETUS · ENCHIRIDION 50",
+      "en": ["KEEP YOUR", "WORD TO", "YOURSELF."],
+      "blocks": [
+        {
+          "lines": [
+            "“จะนอนก่อนห้าทุ่ม” “จะไม่กินดึก”",
+            "ตั้งกฎเอง แล้วก็แหกเองทุกคืน"
+          ]
+        },
+        {
+          "lines": [
+            "เอพิคเททัส ครูสาย Stoic ที่เคยเป็นทาส",
+            "สอนให้ถือกฎที่ตั้งไว้ เหมือนเป็นกฎหมาย",
+            "ใครจะว่ายังไง ก็ทำตามนั้น"
+          ],
+          "tone": "muted"
+        }
+      ]
+    }
+  ]
+}
