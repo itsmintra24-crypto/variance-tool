@@ -1,0 +1,32 @@
+{
+  "slug": "log-078",
+  "no": "LOG 078",
+  "date": "2026-12-21",
+  "topic": "Year-end review that credits our teachers: at the end of the year we count only what we achieved and forget the people whose habits we copied (the friend who runs early, the parent who eats simply, the coach who fixed our form); discipline is learned from someone, so we name them",
+  "figure": "Marcus Aurelius, Roman emperor and Stoic, 121-180 AD (Meditations Book 1: he opens his notebook by listing what he learned from each person, e.g. 1.5, from his tutor: to endure hard work, to want little, to do things with his own hands). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "MARCUS AURELIUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "MARCUS AURELIUS · MEDITATIONS 1",
+      "en": ["WHO", "TAUGHT", "YOU THIS?"],
+      "blocks": [
+        {
+          "lines": [
+            "สิ้นปี เรานับแต่สิ่งที่ตัวเองทำได้",
+            "ลืมนับคนที่สอนให้เราทำได้"
+          ]
+        },
+        {
+          "lines": [
+            "มาร์คัส ออเรลิอัส จักรพรรดิโรมันสาย Stoic",
+            "เปิดบันทึกด้วยรายชื่อคนที่สอนเขา",
+            "จากครูคนหนึ่ง เขาได้ความอดทนต่องานหนัก"
+          ],
+          "tone": "muted"
+        }
+      ]
+    }
+  ]
+}
