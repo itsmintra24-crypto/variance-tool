@@ -1,0 +1,32 @@
+{
+  "slug": "log-079",
+  "no": "LOG 079",
+  "date": "2026-12-22",
+  "topic": "Putting life on hold until the goal: we tell ourselves we'll be happy once we hit the weight, the pace or the body, so every good day of training and eating well counts for nothing; treat each day as complete in itself",
+  "figure": "Seneca, Roman Stoic philosopher c. 4 BC-65 AD (Moral Letters 12.8-9: every day should be ordered as if it closed the series and completed our life; going to sleep we should be able to say 'I have lived', and if another day is added, receive it gladly). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "SENECA",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "SENECA · MORAL LETTERS 12",
+      "en": ["TODAY IS", "NOT A", "WAITING", "ROOM."],
+      "blocks": [
+        {
+          "lines": [
+            "“ถึงเป้าเมื่อไหร่ ค่อยมีความสุข”",
+            "วันที่ซ้อมดี กินดี เลยไม่เคยถูกนับ"
+          ]
+        },
+        {
+          "lines": [
+            "เซเนกา นักปรัชญา Stoic ชาวโรมัน",
+            "สอนให้ใช้แต่ละวัน เหมือนมันครบในตัว",
+            "ก่อนนอนบอกได้ว่า “วันนี้ ได้ใช้ชีวิตแล้ว”"
+          ],
+          "tone": "muted"
+        }
+      ]
+    }
+  ]
+}
