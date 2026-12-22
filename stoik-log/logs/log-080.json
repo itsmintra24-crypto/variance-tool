@@ -1,0 +1,32 @@
+{
+  "slug": "log-080",
+  "no": "LOG 080",
+  "date": "2026-12-23",
+  "topic": "Holiday autopilot: over the year-end break we tell ourselves we'll let everything go and pick it all back up in January; rest is fine, but attention switched off is not something we can switch back on whenever we like, and each day of drifting makes the next harder",
+  "figure": "Epictetus, Stoic teacher c. 50-135 AD, a former slave (Discourses 4.12, On Attention: when you relax your attention for a while, do not imagine you can recover it whenever you wish; because of today's lapse, what follows is worse; we cannot be faultless, but we can keep intent on not erring). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "EPICTETUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "EPICTETUS · DISCOURSES 4.12",
+      "en": ["REST.", "DON'T", "DRIFT."],
+      "blocks": [
+        {
+          "lines": [
+            "“ปล่อยไปก่อน เดี๋ยวปีใหม่ค่อยเริ่ม”",
+            "แต่ความใส่ใจ ไม่ได้กดเปิดคืนได้ทันที"
+          ]
+        },
+        {
+          "lines": [
+            "เอพิคเททัส ครู Stoic ที่เคยเป็นทาส",
+            "เตือนว่า ปล่อยใจเผลอไปวันนี้",
+            "พรุ่งนี้จะยิ่งดึงกลับยากขึ้น"
+          ],
+          "tone": "muted"
+        }
+      ]
+    }
+  ]
+}
