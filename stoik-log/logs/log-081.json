@@ -1,0 +1,32 @@
+{
+  "slug": "log-081",
+  "no": "LOG 081",
+  "date": "2026-12-24",
+  "topic": "Training without a direction: before the new year we promise to train harder, but can't say what for, so every trend, programme and opinion pushes us around; decide where you're heading first, then every session has a direction",
+  "figure": "Seneca, Roman Stoic philosopher c. 4 BC-65 AD (Moral Letters 71.3: when a man does not know which harbour he is making for, no wind is the right wind; our plans go astray because they have no aim). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "SENECA",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "SENECA · MORAL LETTERS 71",
+      "en": ["KNOW", "YOUR", "PORT."],
+      "blocks": [
+        {
+          "lines": [
+            "“ปีหน้า จะซ้อมให้หนักกว่าเดิม”",
+            "แต่ยังตอบไม่ได้ ว่าซ้อมไปเพื่ออะไร"
+          ]
+        },
+        {
+          "lines": [
+            "เซเนกา นักปรัชญา Stoic ชาวโรมัน",
+            "บอกว่า เรือที่ไม่รู้ว่าจะไปท่าไหน",
+            "ลมทิศไหนพัดมา ก็ไม่ใช่ลมที่ช่วย"
+          ],
+          "tone": "muted"
+        }
+      ]
+    }
+  ]
+}
