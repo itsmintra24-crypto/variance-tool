@@ -1,0 +1,32 @@
+{
+  "slug": "log-082",
+  "no": "LOG 082",
+  "date": "2026-12-25",
+  "topic": "Seeing through quick-fix promises: '30-day transformation', fat-burning teas and shiny before-and-after photos make us want to believe; describe the thing plainly, for what it actually is, and it loses its pull, so we go back to the plain work that does work",
+  "figure": "Marcus Aurelius, Roman emperor and Stoic, 121-180 AD (Meditations 6.13: see fine food and wine for what they are, Falernian wine is just grape juice, the purple robe is sheep's wool dipped in shellfish blood; strip things bare and see how cheap they are). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "MARCUS AURELIUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "MARCUS AURELIUS · MEDITATIONS 6.13",
+      "en": ["SEE IT", "PLAINLY."],
+      "blocks": [
+        {
+          "lines": [
+            "“30 วันหุ่นเปลี่ยน” “ชาลดไขมัน”",
+            "ฟังทีไร ก็อยากเชื่อทุกที"
+          ]
+        },
+        {
+          "lines": [
+            "มาร์คัส ออเรลิอัส จักรพรรดิโรมัน",
+            "ฝึกมองของหรูให้เห็นตามจริง",
+            "ไวน์ชั้นดี ก็แค่น้ำองุ่นหมัก"
+          ],
+          "tone": "muted"
+        }
+      ]
+    }
+  ]
+}
