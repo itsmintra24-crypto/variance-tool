@@ -1,0 +1,32 @@
+{
+  "slug": "log-083",
+  "no": "LOG 083",
+  "date": "2026-12-26",
+  "topic": "Collecting training content instead of using it: we save workout posts, screenshot programmes and watch form videos until it feels like progress, but nothing changes until it shows up in our own body and routine; progress is judged by what the practice has made of us, not by what we have gathered",
+  "figure": "Epictetus, Stoic teacher c. 50-135 AD, a former slave (Discourses 1.4.13-17: a student offers his reading of Chrysippus as proof of progress; Epictetus answers that it is as if an athlete, asked to show his shoulders, pointed to his jumping-weights; he wants to see what the weights have achieved). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "EPICTETUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "EPICTETUS · DISCOURSES 1.4",
+      "en": ["SHOW ME", "THE", "SHOULDERS."],
+      "blocks": [
+        {
+          "lines": [
+            "เซฟท่าซ้อมไว้เต็มเครื่อง",
+            "แต่ยังไม่ได้ลองสักท่า"
+          ]
+        },
+        {
+          "lines": [
+            "เอพิคเททัส ครู Stoic ที่เคยเป็นทาส",
+            "บอกว่า ไม่ต้องให้ดูตุ้มน้ำหนัก",
+            "ให้ดูผลที่มันสร้างในตัวเรา"
+          ],
+          "tone": "muted"
+        }
+      ]
+    }
+  ]
+}
