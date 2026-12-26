@@ -1,0 +1,32 @@
+{
+  "slug": "log-084",
+  "no": "LOG 084",
+  "date": "2026-12-27",
+  "topic": "Only two modes with tempting food: we either ban it completely or, once we start, can't stop; real self-control is being able to go without it and also to enjoy it in moderation without losing control",
+  "figure": "Marcus Aurelius, Roman emperor and Stoic, 121-180 AD (Meditations 1.16: of his adoptive father, the emperor Antoninus Pius: he could both abstain from and enjoy the things most people are too weak to abstain from or cannot enjoy without excess, as is told of Socrates). Paraphrased, not quoted; applied to food. Single quote page, at Mintra's request",
+  "stamp": "MARCUS AURELIUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "MARCUS AURELIUS · MEDITATIONS 1.16",
+      "en": ["ENJOY IT.", "THEN", "STOP."],
+      "blocks": [
+        {
+          "lines": [
+            "เจอของอร่อย เรามีแค่สองโหมด",
+            "ห้ามแตะเลย หรือกินจนหยุดไม่ได้"
+          ]
+        },
+        {
+          "lines": [
+            "มาร์คัส ออเรลิอัส จักรพรรดิโรมัน",
+            "ชื่นชมพ่อบุญธรรม ที่ของแบบนี้",
+            "จะงดก็งดได้ จะกินก็กินอย่างพอดี"
+          ],
+          "tone": "muted"
+        }
+      ]
+    }
+  ]
+}
