@@ -1,0 +1,32 @@
+{
+  "slug": "log-085",
+  "no": "LOG 085",
+  "date": "2026-12-28",
+  "topic": "New Year resolutions: every year we set ten goals and drop almost all of them within a month; better to choose a few and keep them for life than to promise everything and keep nothing",
+  "figure": "Seneca, Roman Stoic philosopher c. 4 BC-65 AD (Moral Letters 108.13-17, 108.22: inspired as a young man by his teacher Attalus, he gave up many comforts; back in city life he kept only a few of those resolutions, but kept them for life, e.g. oysters and mushrooms given up forever, no wine, no perfume; where he relaxed, he kept a limit close to abstinence). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "SENECA",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "SENECA · MORAL LETTERS 108",
+      "en": ["KEEP A FEW.", "FOR LIFE."],
+      "blocks": [
+        {
+          "lines": [
+            "ปีใหม่ทีไร เราตั้งเป้าเป็นสิบข้อ",
+            "ไม่ถึงเดือน ก็หลุดเกือบหมด"
+          ]
+        },
+        {
+          "lines": [
+            "เซเนกา นักปรัชญาโรมัน เลิกหลายอย่าง",
+            "ตามที่ครูสอน สุดท้ายเหลือไม่กี่ข้อ",
+            "แต่ข้อที่เหลือ เขาทำไปทั้งชีวิต"
+          ],
+          "tone": "muted"
+        }
+      ]
+    }
+  ]
+}
