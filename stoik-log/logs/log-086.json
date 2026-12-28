@@ -1,0 +1,32 @@
+{
+  "slug": "log-086",
+  "no": "LOG 086",
+  "date": "2026-12-29",
+  "topic": "Training only when someone holds us up: when the training partner cancels, the challenge group goes quiet or the coach's programme ends, we stop too; help and company are good, but the habit has to be able to stand on its own",
+  "figure": "Marcus Aurelius, Roman emperor and Stoic, 121-180 AD (Meditations 3.5: be cheerful, not needing help from outside or the calm that others give; one must stand upright, not be held upright by others; echoed in 7.12). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "MARCUS AURELIUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "MARCUS AURELIUS · MEDITATIONS 3.5",
+      "en": ["STAND ON", "YOUR OWN."],
+      "blocks": [
+        {
+          "lines": [
+            "เพื่อนยกเลิกนัดซ้อม กลุ่มชาเลนจ์เงียบ",
+            "แล้วเราก็หยุดไปพร้อมกัน"
+          ]
+        },
+        {
+          "lines": [
+            "มาร์คัส ออเรลิอัส จักรพรรดิโรมัน",
+            "เตือนตัวเองว่า ให้ยืนตรงได้ด้วยตัวเอง",
+            "ไม่ใช่ต้องมีคนคอยประคองถึงจะยืนได้"
+          ],
+          "tone": "muted"
+        }
+      ]
+    }
+  ]
+}
