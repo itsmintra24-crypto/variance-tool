@@ -1,0 +1,35 @@
+{
+  "slug": "log-087",
+  "no": "LOG 087",
+  "date": "2026-12-30",
+  "topic": "Never testing ourselves: we keep to the same comfortable distance and the same familiar weights and never try a time trial, a harder class or a new limit, so we never find out what we are capable of; a safe, planned test is part of training",
+  "figure": "Seneca, Roman Stoic philosopher c. 4 BC-65 AD (On Providence 4.3: I judge you unfortunate because you have never been unfortunate; you have passed through life without an opponent, and no one will know what you could do, not even you). Paraphrased, not quoted; applied to voluntary tests in training. Single quote page, at Mintra's request",
+  "stamp": "SENECA",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "SENECA · ON PROVIDENCE 4",
+      "en": [
+        "UNTESTED.",
+        "UNKNOWN."
+      ],
+      "blocks": [
+        {
+          "lines": [
+            "เราซ้อมแต่ระยะเดิม น้ำหนักเดิม",
+            "ไม่เคยลองดูสักครั้ง ว่าไปได้แค่ไหน"
+          ]
+        },
+        {
+          "lines": [
+            "เซเนกา นักปรัชญาโรมัน บอกว่า",
+            "คนที่ไม่เคยเจอคู่ต่อสู้เลย",
+            "ไม่มีใครรู้ว่าทำได้แค่ไหน แม้แต่ตัวเอง"
+          ],
+          "tone": "muted"
+        }
+      ]
+    }
+  ]
+}
