@@ -1,0 +1,33 @@
+{
+  "slug": "log-088",
+  "no": "LOG 088",
+  "date": "2026-12-31",
+  "topic": "Treating time as endless: on the last day of the year we push looking after the body to 'next year' and 'someday', as if there will always be more years; the body we can care for is the one we have now, while we still can",
+  "figure": "Marcus Aurelius, Roman emperor and Stoic, 121-180 AD (Meditations 4.17: do not act as if you were going to live ten thousand years; death hangs over you; while you live, while it is in your power, be good). Paraphrased, not quoted; applied to caring for the body. Single quote page, at Mintra's request",
+  "stamp": "MARCUS AURELIUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "MARCUS AURELIUS · MEDITATIONS 4.17",
+      "en": ["WHILE", "YOU CAN."],
+      "blocks": [
+        {
+          "lines": [
+            "“ปีหน้าค่อยเริ่มดูแลตัวเอง”",
+            "เราพูดเหมือนปีมีให้ใช้ไม่หมด"
+          ]
+        },
+        {
+          "lines": [
+            "มาร์คัส ออเรลิอัส จักรพรรดิโรมัน",
+            "เตือนตัวเองว่า อย่าใช้ชีวิต",
+            "ราวกับจะอยู่ได้อีกเป็นหมื่นปี",
+            "ระหว่างที่ยังทำได้ ให้ทำสิ่งที่ดีเลย"
+          ],
+          "tone": "muted"
+        }
+      ]
+    }
+  ]
+}
