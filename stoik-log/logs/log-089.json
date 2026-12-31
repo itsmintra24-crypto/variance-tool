@@ -1,0 +1,33 @@
+{
+  "slug": "log-089",
+  "no": "LOG 089",
+  "date": "2027-01-01",
+  "topic": "'I'll never be the best, so why bother?': at the start of the year we compare ourselves with athletes and fit people online, decide we will never get there and give up before starting; we don't stop training just because we will never reach the top",
+  "figure": "Epictetus, Stoic teacher c. 50-135 AD, a former slave (Discourses 1.2.35-37: I am not Milo, yet I do not neglect my body; not Croesus, yet I do not neglect my property; we do not give up any discipline because we despair of reaching the highest degree in it). Paraphrased, not quoted. Single quote page, at Mintra's request",
+  "stamp": "EPICTETUS",
+  "handle": "@stoik_training",
+  "slides": [
+    {
+      "type": "closing",
+      "kicker": "EPICTETUS · DISCOURSES 1.2",
+      "en": ["BEST IS", "NOT THE", "POINT."],
+      "blocks": [
+        {
+          "lines": [
+            "“ยังไงก็ไม่มีวันเก่งเท่าเขา”",
+            "แล้วเราจะซ้อมไปทำไม"
+          ]
+        },
+        {
+          "lines": [
+            "เอพิคเททัส ครู Stoic ที่เคยเป็นทาส",
+            "บอกว่า เขาไม่ใช่นักกีฬาระดับตำนาน",
+            "แต่ก็ไม่เคยทิ้งการดูแลร่างกาย",
+            "เราไม่เลิกฝึก แค่เพราะไปไม่ถึงที่สุด"
+          ],
+          "tone": "muted"
+        }
+      ]
+    }
+  ]
+}
